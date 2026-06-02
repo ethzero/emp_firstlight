@@ -1,0 +1,20 @@
+# Source SDK intermediate compile files
+*.prt
+*.lin
+*.d3dbsp
+
+# Compile logs (useful locally, not for the repo)
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Claude Code internal settings
+.claude/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
